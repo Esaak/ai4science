@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Запуск MCP-сервера figure-examples из окружения учебного агента.
+# PYTHON=/path/to/python — переопределить интерпретатор (по умолчанию python3).
+set -euo pipefail
+here="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+exec "${PYTHON:-python3}" "$here/figure_examples_mcp.py" "$@"
